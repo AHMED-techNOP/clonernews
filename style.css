@@ -1,0 +1,18 @@
+#data{
+    border-collapse: collapse;
+    width: 90%;
+}
+
+#data thead tr th:hover{
+    background-color: #879646a3;
+    cursor: pointer;
+}
+
+#data thead th{
+    padding: 8px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    color: white;
+    background-color: #277d41;
+}
