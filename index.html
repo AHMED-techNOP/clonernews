@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Hacker News</title>
+</head>
+
+<body style="width: 700px; margin: auto;">
+
+    <div class="header" style="position: fixed;top: 0; padding-top: 8px; background-color: white; margin-bottom: 3px; width: 100%;">
+       
+        <button id="stories">Stories <span id="storyspan">0</span> </button>
+        <button id="jobs">Jobs<span id="jobspan">0</span></button>
+        <button id="comments">Comments<span id="commentspan">0</span></button>
+        <button id="polls">Polls<span id="pollspan">0</span></button>
+        
+    </div>
+
+    <script type="module" src="./script.js"></script>
+
+     
+
+        <div class="container" style="padding-top: 15px;">
+
+        </div>
+      
+
+
+    
+    <div class="loader"></div>
+
+    <div id="modal" style="display: none;">
+        <div class="modal-content">
+            <span id="close-modal" style="cursor: pointer;">&times;</span>
+            <h2>Comment Parent ID</h2>
+            <p id="parent-id"></p>
+        </div>
+    </div>
+        
+</body>
+</html>
